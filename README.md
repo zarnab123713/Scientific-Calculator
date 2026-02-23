@@ -83,7 +83,7 @@ No installation needed.
 
 0-9	Numbers
 
-+ - * /	Operators
+(+ - * /)	Operators
 
 Enter	Calculate
 
